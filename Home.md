@@ -8,3 +8,7 @@ has to be added to CMakeLists.txt or CMake won't compile a QML object properly. 
 
 ----
 Pesty nonsense with the location of `main.qml` and where and when it's loaded. It's loading `main.qrc` with a `fromLocalFile` call because `QUrl` is obnoxious. I'll try to figure it out. (17 Oct)
+
+----
+
+Branch on 10/17 was supposed to "branch off" from regular ydd master... *sigh*
